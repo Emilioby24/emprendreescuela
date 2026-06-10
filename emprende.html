@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emprende IA Perú</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:linear-gradient(to bottom,#f7fbff,#eefcff);color:#222}
+header{
+background:linear-gradient(135deg,#0047ab,#00c389,#ffb703);
+color:white;text-align:center;padding:120px 20px;
+}
+header h1{font-size:4.5rem;font-weight:800}
+header p{max-width:900px;margin:20px auto;font-size:1.2rem}
+.btn{display:inline-block;background:white;color:#0047ab;padding:15px 35px;border-radius:40px;text-decoration:none;font-weight:700}
+nav{background:white;position:sticky;top:0;padding:15px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+nav a{text-decoration:none;margin:0 15px;color:#0047ab;font-weight:600}
+section{padding:80px 8%}
+h2{text-align:center;color:#0047ab;font-size:2.6rem;margin-bottom:15px}
+.sub{text-align:center;max-width:1000px;margin:auto auto 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{
+background:white;padding:25px;border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.3s
+}
+.card:hover{transform:translateY(-10px)}
+.card h3{color:#00a86b}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.stat{padding:30px;border-radius:20px;color:white;text-align:center}
+.s1{background:#0047ab}.s2{background:#00a86b}.s3{background:#ff8c00}.s4{background:#7b2cbf}
+.stat h3{font-size:3rem}
+.generator,.promo{
+background:white;padding:30px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.08)
+}
+select,input,textarea,button{
+width:100%;padding:14px;margin-top:10px;border-radius:10px;border:1px solid #ddd
+}
+button{background:#00a86b;color:white;font-weight:700;border:none}
+.result{margin-top:15px;background:#eef7ff;padding:20px;border-radius:12px}
+footer{background:#003366;color:white;text-align:center;padding:40px}
+.highlight{background:#fff4d6;padding:20px;border-left:6px solid #ffb703;border-radius:10px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🚀 EMPRENDE IA</h1>
+<p>
+La plataforma que ayuda a los jóvenes peruanos a descubrir oportunidades, crear proyectos innovadores,
+promocionar sus emprendimientos y transformar sus ideas en soluciones para sus comunidades.
+</p>
+<a href="#ideas" class="btn">Explorar Ideas</a>
+</header>
+
+<nav>
+<a href="#problema">Problema</a>
+<a href="#solucion">Solución</a>
+<a href="#impacto">Impacto</a>
+<a href="#ideas">Ideas</a>
+<a href="#promociona">Promociona</a>
+<a href="#vision">Visión</a>
+</nav>
+
+<section id="problema">
+<h2>¿Qué problema existe?</h2>
+<p class="sub">
+Miles de estudiantes tienen creatividad, talento y ganas de emprender. Sin embargo, muchos no cuentan con orientación,
+mentoría, herramientas tecnológicas o espacios donde puedan mostrar sus proyectos. Como consecuencia, muchas ideas con gran potencial nunca llegan a desarrollarse.
+</p>
+<div class="highlight">
+<b>Emprende IA</b> nace para ayudar a los estudiantes a descubrir oportunidades, crear soluciones innovadoras y dar visibilidad a sus emprendimientos.
+</div>
+</section>
+
+<section id="solucion">
+<h2>Nuestra Solución</h2>
+<div class="grid">
+<div class="card"><h3>💡 Generación de Ideas</h3><p>Ideas innovadoras basadas en problemas reales de la comunidad.</p></div>
+<div class="card"><h3>📚 Recursos</h3><p>Guías para aprender sobre innovación, marketing y emprendimiento.</p></div>
+<div class="card"><h3>🌎 Impacto Social</h3><p>Proyectos enfocados en mejorar la calidad de vida de las personas.</p></div>
+<div class="card"><h3>📢 Promoción</h3><p>Espacio donde los estudiantes pueden mostrar sus emprendimientos.</p></div>
+<div class="card"><h3>🚀 Innovación</h3><p>Uso de tecnología para resolver problemas de manera creativa.</p></div>
+<div class="card"><h3>🤝 Comunidad</h3><p>Conectar estudiantes con intereses similares.</p></div>
+</div>
+</section>
+
+<section id="impacto">
+<h2>Impacto Esperado</h2>
+<div class="stats">
+<div class="stat s1"><h3>25</h3><p>Regiones del Perú</p></div>
+<div class="stat s2"><h3>1000+</h3><p>Ideas generadas</p></div>
+<div class="stat s3"><h3>500+</h3><p>Emprendimientos promocionados</p></div>
+<div class="stat s4"><h3>10 000+</h3><p>Jóvenes beneficiados</p></div>
+</div>
+</section>
+
+<section id="ideas">
+<h2>Generador de Ideas</h2>
+<div class="generator">
+<p>Selecciona un área de interés y descubre una oportunidad de emprendimiento.</p>
+<select id="area">
+<option>Tecnología</option>
+<option>Educación</option>
+<option>Medio Ambiente</option>
+<option>Agricultura</option>
+<option>Turismo</option>
+</select>
+<button onclick="generar()">Generar Idea</button>
+<div id="resultado" class="result">Tu idea aparecerá aquí.</div>
+</div>
+</section>
+
+<section id="promociona">
+<h2>Promociona tu Emprendimiento</h2>
+<p class="sub">
+Los estudiantes podrán publicar sus proyectos, compartir imágenes, describir sus productos o servicios y dar a conocer sus iniciativas a la comunidad educativa.
+</p>
+<div class="promo">
+<input placeholder="Nombre de tu emprendimiento">
+<input placeholder="Categoría">
+<textarea rows="5" placeholder="Describe tu emprendimiento y cómo ayuda a la comunidad"></textarea>
+<button>Publicar Emprendimiento</button>
+</div>
+</section>
+
+<section>
+<h2>Oportunidades por Región</h2>
+<div class="grid">
+<div class="card"><h3>🏔 Sierra</h3><p>Agricultura inteligente, educación digital y energías renovables.</p></div>
+<div class="card"><h3>🌊 Costa</h3><p>Tecnología, reciclaje y economía circular.</p></div>
+<div class="card"><h3>🌳 Selva</h3><p>Ecoturismo, conservación ambiental y bioemprendimientos.</p></div>
+</div>
+</section>
+
+<section id="vision">
+<h2>Nuestra Visión</h2>
+<p class="sub">
+Convertirnos en la plataforma líder de innovación estudiantil del Perú, donde cada joven tenga la oportunidad de desarrollar sus habilidades,
+crear soluciones para su comunidad y construir un futuro mejor a través del emprendimiento.
+</p>
+</section>
+
+<footer>
+<h3>🌟 Emprende IA</h3>
+<p>Transformando ideas en oportunidades para el Perú.</p>
+<p>Proyecto de Crea y Emprende</p>
+</footer>
+
+<script>
+function generar(){
+const ideas={
+"Tecnología":"Aplicación que conecte estudiantes con oportunidades de emprendimiento y aprendizaje.",
+"Educación":"Plataforma colaborativa para compartir recursos educativos gratuitos.",
+"Medio Ambiente":"Sistema de reciclaje escolar con recompensas y puntos ecológicos.",
+"Agricultura":"Huertos inteligentes para colegios con monitoreo digital.",
+"Turismo":"Portal para promocionar atractivos turísticos y emprendimientos locales."
+};
+document.getElementById("resultado").innerHTML=ideas[document.getElementById("area").value];
+}
+</script>
+
+</body>
+</html>
